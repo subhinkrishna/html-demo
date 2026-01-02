@@ -1,0 +1,27 @@
+.card-container {
+    background-color: lightgreen;
+    padding: 24px;
+    border-radius: 12px;
+    font-weight: bolder;
+    width: 500px;
+    height: 200px;
+}
+
+.card-container2 {
+    background-color: lightgreen;
+    padding: 24px;
+    border-radius: 12px;
+    font-weight: bolder;
+    width: 500px;
+    height: 150px;
+}
+
+.flex-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: cornflowerblue;
+    height: 100vh;
+    flex-direction: column-reverse;
+}
